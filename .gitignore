@@ -1,0 +1,10 @@
+__pycache__/
+build/
+dist/
+pyvenv.cfg
+bin/
+include/
+lib/
+lib64
+.env
+*.spec

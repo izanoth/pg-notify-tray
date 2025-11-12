@@ -1,0 +1,22 @@
+[project]
+name = "pyPgNotify2"
+version = "0.1.0"
+description = "Postgres Notify Tray - a minimal PyQt5 system-tray app that listens to PostgreSQL LISTEN/NOTIFY and shows a corner popup on each event."
+authors = [
+    { name = "Your Name", email = "your.email@example.com" },
+]
+dependencies = [
+    "PyQt5>=5.15.11",
+    "psycopg2-binary>=2.9.10",
+    "python-dotenv>=1.1.1",
+]
+requires-python = ">=3.11"
+readme = "README.md"
+license = { text = "MIT" }
+
+[project.scripts]
+pyPgNotify2 = "pyPgNotify2:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
